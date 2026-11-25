@@ -2297,7 +2297,7 @@ static const u8 sGetMonDataEVConstants[] =
 // For stat-raising items
 static const u8 sStatsToRaise[] =
 {
-    STAT_ATK, STAT_ATK, STAT_SPEED, STAT_DEF, STAT_SPATK, STAT_ACC
+    STAT_ATK, STAT_ATK, STAT_SPEED, STAT_DEF, STAT_SPATK, STAT_ACC, STAT_SPDEF
 };
 
 // 3 modifiers each for how much to change friendship for different ranges
@@ -9088,6 +9088,14 @@ bool8 PokemonUseItemEffects(struct Pokemon *mon, u16 item, u8 partyIndex, u8 mov
             break;
         }
     }
+
+    if (item == ITEM_X_SP_DEF && gMain.inBattle
+     && gBattleMons[gActiveBattler].statStages[STAT_SPDEF] < MAX_STAT_STAGE)
+    {
+        gBattleMons[gActiveBattler].statStages[STAT_SPDEF]++;
+        retVal = FALSE;
+    }
+
     return retVal;
 }
 
@@ -9268,6 +9276,12 @@ u8 *UseStatIncreaseItem(u16 itemId)
     }
 
     gPotentialItemEffectBattler = gBattlerInMenuId;
+
+    if (itemId == ITEM_X_SP_DEF)
+    {
+        BufferStatRoseMessage(6);
+        return gDisplayedStringBattle;
+    }
 
     for (i = 0; i < 3; i++)
     {

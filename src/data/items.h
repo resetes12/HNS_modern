@@ -814,18 +814,6 @@ const struct Item gItems[] =
         .fieldUseFunc = ItemUseOutOfBattle_Fertilizer,
     },
 
-
-    [ITEM_03D] =
-    {
-        .name = _("????????"),
-        .itemId = ITEM_NONE,
-        .price = 0,
-        .description = sDummyDesc,
-        .pocket = POCKET_ITEMS,
-        .type = ITEM_USE_BAG_MENU,
-        .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
-    },
-
     [ITEM_03E] =
     {
         .name = _("????????"),
@@ -1035,6 +1023,19 @@ const struct Item gItems[] =
         .itemId = ITEM_X_SPECIAL,
         .price = 350,
         .description = sXSpecialDesc,
+        .pocket = POCKET_ITEMS,
+        .type = ITEM_USE_BAG_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
+        .battleUsage = ITEM_B_USE_OTHER,
+        .battleUseFunc = ItemUseInBattle_StatIncrease,
+    },
+
+    [ITEM_X_SP_DEF] =
+    {
+        .name = _("X Sp. Def"),
+        .itemId = ITEM_X_SP_DEF,
+        .price = 350,
+        .description = sXSpDefDesc,
         .pocket = POCKET_ITEMS,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -5691,18 +5692,6 @@ const struct Item gItems2[] =
         .fieldUseFunc = ItemUseOutOfBattle_Fertilizer,
     },
 
-
-    [ITEM_03D] =
-    {
-        .name = _("????????"),
-        .itemId = ITEM_NONE,
-        .price = 0,
-        .description = sDummyDesc,
-        .pocket = POCKET_ITEMS,
-        .type = ITEM_USE_BAG_MENU,
-        .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
-    },
-
     [ITEM_03E] =
     {
         .name = _("????????"),
@@ -5912,6 +5901,19 @@ const struct Item gItems2[] =
         .itemId = ITEM_X_SPECIAL,
         .price = 350,
         .description = sXSpecialDesc,
+        .pocket = POCKET_ITEMS,
+        .type = ITEM_USE_BAG_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
+        .battleUsage = ITEM_B_USE_OTHER,
+        .battleUseFunc = ItemUseInBattle_StatIncrease,
+    },
+
+    [ITEM_X_SP_DEF] =
+    {
+        .name = _("X Sp. Def"),
+        .itemId = ITEM_X_SP_DEF,
+        .price = 350,
+        .description = sXSpDefDesc,
         .pocket = POCKET_ITEMS,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,

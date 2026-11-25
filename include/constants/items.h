@@ -72,7 +72,7 @@
 #define ITEM_YELLOW_SHARD 58
 #define ITEM_GREEN_SHARD 59
 #define ITEM_FERTILIZER 60
-#define ITEM_03D 61
+#define ITEM_X_SP_DEF 61
 #define ITEM_03E 62
 #define ITEM_HP_UP 63
 #define ITEM_PROTEIN 64

@@ -56,7 +56,6 @@ struct WonderTrade {
 // Feel free to delete it and remove the check that uses it,
 // if you use the pokeemerald-expansion.
 static const u16 sIsInvalidItem[] = {
-    [ITEM_03D]            = TRUE,
     [ITEM_03E]            = TRUE,
     [ITEM_048]            = TRUE,
     [ITEM_057]            = TRUE,
