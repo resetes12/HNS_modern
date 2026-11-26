@@ -2068,7 +2068,7 @@ static void DrawChoices_Music(int selection, int y)
     DrawOptionMenuChoice(gText_BattleSceneOn, 104, y, styles[0], active);
     DrawOptionMenuChoice(gText_BattleSceneOff, GetStringRightAlignXOffset(1, gText_BattleSceneOff, 198), y, styles[1], active);
 }
-static const u8 sText_Old[]        = _("FRLG");
+static const u8 sText_FRLG_Bgs[]        = _("FRLG");
 static const u8 sText_New[]        = _("Modern");
 static void DrawChoices_New_Backgrounds(int selection, int y)
 {
@@ -2084,11 +2084,10 @@ static void DrawChoices_New_Backgrounds(int selection, int y)
     {
         gSaveBlock2Ptr->optionsNewBackgrounds = 1; //New backgrounds
     }
-    DrawOptionMenuChoice(sText_Old, 104, y, styles[0], active);
+    DrawOptionMenuChoice(sText_FRLG_Bgs, 104, y, styles[0], active);
     DrawOptionMenuChoice(sText_New, GetStringRightAlignXOffset(1, sText_New, 198), y, styles[1], active);
 }
 
-static const u8 sText_OldUI[]        = _("FRLG");
 static const u8 sText_NewUI[]        = _("HGSS");
 static void DrawChoices_New_BattleUI(int selection, int y)
 {
@@ -2104,7 +2103,7 @@ static void DrawChoices_New_BattleUI(int selection, int y)
     {
         gSaveBlock2Ptr->optionsNewBattleUI = 1; //New backgrounds
     }
-    DrawOptionMenuChoice(sText_OldUI, 104, y, styles[0], active);
+    DrawOptionMenuChoice(sText_FRLG_Bgs, 104, y, styles[0], active);
     DrawOptionMenuChoice(sText_NewUI, GetStringRightAlignXOffset(1, sText_NewUI, 198), y, styles[1], active);
 }
 
@@ -2295,6 +2294,8 @@ static void DrawChoices_OverworldSpeed(int selection, int y)
     DrawOptionMenuChoice(sText_BattleSpeed1x, 104, y, styles[0], active);
     DrawOptionMenuChoice(sText_BattleSpeed2x, GetStringRightAlignXOffset(1, sText_BattleSpeed2x, 198), y, styles[1], active);
 }
+
+static const u8 sText_Old[]        = _("Old");
 
 static void DrawChoices_DoubleBattles(int selection, int y)
 {
