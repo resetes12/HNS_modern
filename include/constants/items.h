@@ -73,7 +73,7 @@
 #define ITEM_GREEN_SHARD 59
 #define ITEM_FERTILIZER 60
 #define ITEM_X_SP_DEF 61
-#define ITEM_03E 62
+#define ITEM_PORTABLE_PC 62
 #define ITEM_HP_UP 63
 #define ITEM_PROTEIN 64
 #define ITEM_IRON 65
