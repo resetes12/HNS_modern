@@ -15,6 +15,7 @@
 #include "event_data.h"
 #include "strings.h"
 #include "string_util.h"
+#include "pokedex.h"
 
 static u16 CalculateChecksum(void *, u16);
 static bool8 ReadFlashSector(u8, struct SaveSector *);
@@ -900,9 +901,7 @@ u8 LoadGameSave(u8 saveType)
         break;
     }
 
-#if !DEBUG
     VarSet(VAR_DEBUG_OPTIONS, 0);
-#endif
 
     /* Apply any save modifications that need to be done between versions */
     if (gSaveBlock1Ptr->versionIdMagic != 0xE8F828BC)
