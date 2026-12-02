@@ -1238,7 +1238,7 @@ u8 GetScaledLevel(u8 lvl)
     //HnS updated
     if (!FlagGet(FLAG_DEFEATED_RED))
     {
-        if ((IsTrainerReadyForRematch() == TRUE)/* || (gTrainers[gTrainerBattleOpponent_A].trainerClass == TRAINER_CLASS_INTERVIEWER) && (gSaveBlock2Ptr->optionsDifficulty == 2)*/) 
+        if ((IsTrainerReadyForRematch() == TRUE) && (gSaveBlock2Ptr->optionsDifficulty == 2)) 
         //hardmode rematches level cap
         {
             // If the player is Champion, has 8 or more badges,
@@ -1262,7 +1262,7 @@ u8 GetScaledLevel(u8 lvl)
             else if ((lvl >= 50) && (badgeCount == 8)) //+5
                 lvl = 50;
         }
-        else if ((IsTrainerReadyForRematch() == TRUE)/* || (gTrainers[gTrainerBattleOpponent_A].trainerClass == TRAINER_CLASS_INTERVIEWER) && (gSaveBlock2Ptr->optionsDifficulty == 1)*/) 
+        else if ((IsTrainerReadyForRematch() == TRUE) && (gSaveBlock2Ptr->optionsDifficulty == 1)) 
         //normal mode rematch level cap
         {
             // If the player is Champion, has 8 or more badges,
@@ -1286,7 +1286,7 @@ u8 GetScaledLevel(u8 lvl)
             else if ((lvl >= 45) && (badgeCount == 8))
                 lvl = 45;
         }
-        else if ((IsTrainerReadyForRematch() == TRUE)/* || (gTrainers[gTrainerBattleOpponent_A].trainerClass == TRAINER_CLASS_INTERVIEWER) && (gSaveBlock2Ptr->optionsDifficulty == 0)*/) 
+        else if ((IsTrainerReadyForRematch() == TRUE) && (gSaveBlock2Ptr->optionsDifficulty == 0)) 
         //easy mode rematch level cap, unchanged from Normal
         {
             // If the player is Champion, has 8 or more badges,
